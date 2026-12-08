@@ -33,7 +33,7 @@ A beginner-friendly yet powerful image processing pipeline built with Python. Lo
 Clone the repository:
 
 ```bash
-git clone https://github.com/nikhilkumar210h-debug/image-processing-pipeline
+git clone https://github.com/nikhil-kumar-210h/image-processing-pipeline
 cd image-processing-pipeline
 ```
 
