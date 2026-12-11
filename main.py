@@ -122,7 +122,7 @@ for name, img in zip(names, images):
     sharpened = apply_sharpen(img)
     edges     = apply_edges(img)
 
-    plt.figure(figsize=(20, 4))
+    plt.figure(figsize=(22, 4))
     plt.suptitle(f"Image: {name}", fontsize=14)
 
     plt.subplot(1,8,1); plt.imshow(img);              plt.title("Original");       plt.axis("off")
@@ -133,6 +133,7 @@ for name, img in zip(names, images):
     plt.subplot(1,8,6); plt.imshow(blurred,cmap='gray');plt.title("Blur");         plt.axis("off")
     plt.subplot(1,8,7); plt.imshow(sharpened,cmap='gray');plt.title("Sharpen");    plt.axis("off")
     plt.subplot(1,8,8); plt.imshow(edges,cmap='gray');plt.title("Edges");          plt.axis("off")
+    plt.subplot(1,9,9); plt.imshow(rotated)          ;plt.title("Rotated");        plt.axis("off")
 
     plt.tight_layout()
     plt.show()
