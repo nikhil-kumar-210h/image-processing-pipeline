@@ -133,7 +133,7 @@ for name, img in zip(names, images):
     plt.subplot(1,8,6); plt.imshow(blurred,cmap='gray');plt.title("Blur");         plt.axis("off")
     plt.subplot(1,8,7); plt.imshow(sharpened,cmap='gray');plt.title("Sharpen");    plt.axis("off")
     plt.subplot(1,8,8); plt.imshow(edges,cmap='gray');plt.title("Edges");          plt.axis("off")
-    plt.subplot(1,9,9); plt.imshow(rotated)          ;plt.title("Rotated");        plt.axis("off")
+    plt.subplot(1,8,9); plt.imshow(rotated)          ;plt.title("Rotated");        plt.axis("off")
 
     plt.tight_layout()
     plt.show()
